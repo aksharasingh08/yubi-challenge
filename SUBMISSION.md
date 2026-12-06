@@ -1,8 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
-**Candidate Name:** [YOUR NAME]
-**Institution & Roll Identifier:** [COLLEGE | ROLL NO]
-**GitHub Repository Link:** [URL]
-**Target Commit Hash:** [SHA]
+**Candidate Name:** [Akshara Singh]
+**Institution & Roll Identifier:** [VIT Bhopal | 23BAI10392]
+**GitHub Repository Link:** [https://github.com/aksharasingh08/yubi-challenge]
+**Target Commit Hash:** [b11df57b0e9b2f4d79efb09152572e16fe8740b5]
 
 ## 1. Problem Definition
 Price fixed-rate bonds deterministically from term-sheet conventions (day count, frequency,
@@ -57,7 +57,7 @@ freq, convention), group bonds by length, multiprocess or Numba/Rust core, and s
 Limits: only short first stubs, fixed-rate bullets, weekend/holiday-list calendars.
 
 ## 8. AI Assistance Audit Log
-Tools: [Claude / other]. Flaw found: [DESCRIBE A REAL BUG YOU HIT, e.g. first draft of my Excel
+Tools: [Claude]. Flaw found: [ first draft of my Excel
 parity test asserted accrued = 0 when settlement was mid-period; diagnosed by recomputing
 90/180 x 2.875 = 1.4375; fixed the test. Also a pull-to-par test used a tolerance too tight for
 a 15-day gap; moved settlement to 1 day before maturity.]
